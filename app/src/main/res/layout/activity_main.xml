@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <Button
+        android:id="@+id/btnMenu"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="28dp"
+        android:layout_marginEnd="244dp"
+        android:text="Retour au Menu"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:ignore="MissingConstraints"
+        tools:layout_editor_absoluteX="16dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="16dp"
+        tools:context=".MainActivity"
+        tools:layout_editor_absoluteX="0dp"
+        tools:layout_editor_absoluteY="36dp">
+
+
+        <!-- Image affichée -->
+
+
+        <!-- Message de feedback -->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/fenetre"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:id="@+id/iv_color"
+                android:layout_width="300dp"
+                android:layout_height="300dp"
+                android:layout_marginStart="4dp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <ImageView
+                android:id="@+id/iv_niv4"
+                android:layout_width="300dp"
+                android:layout_height="300dp"
+                android:layout_marginStart="4dp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:srcCompat="@drawable/niv_gris_1" />
+
+            <ImageView
+                android:id="@+id/iv_niv3"
+                android:layout_width="300dp"
+                android:layout_height="300dp"
+                android:layout_marginStart="4dp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:srcCompat="@drawable/niv_gris_3" />
+
+
+            <ImageView
+                android:id="@+id/iv_niv2"
+                android:layout_width="300dp"
+                android:layout_height="300dp"
+                android:layout_marginStart="4dp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:srcCompat="@drawable/niv_gris_2" />
+
+            <ImageView
+                android:id="@+id/iv_niv1"
+                android:layout_width="303dp"
+                android:layout_height="298dp"
+                android:layout_marginStart="4dp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:srcCompat="@drawable/niv_gris_4" />
+
+            <ImageView
+                android:id="@+id/iv_gris"
+                android:layout_width="302dp"
+                android:layout_height="220dp"
+                android:layout_marginStart="4dp"
+                android:layout_marginTop="52dp"
+                android:background="@drawable/image_grisee"
+                android:scaleType="fitCenter"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="@+id/iv_color" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <TextView
+            android:id="@+id/textMessage"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:padding="10dp"
+            android:text="Sur quel continent trouve t-on ce lieu ?"
+            android:textSize="18sp" />
+
+        <!-- Boutons de réponse -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <Button
+                android:id="@+id/btnAsie"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Asie" />
+
+            <Button
+                android:id="@+id/btnEurope"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Europe" />
+
+            <Button
+                android:id="@+id/btnNordAmerique"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Amérique du Nord" />
+
+            <Button
+                android:id="@+id/btnSudAmerique"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Amérique du Sud" />
+
+            <Button
+                android:id="@+id/btnOceanie"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Océanie" />
+
+            <Button
+                android:id="@+id/btnAfrique"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Afrique" />
+
+        </LinearLayout>
+
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
