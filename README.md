@@ -39,7 +39,7 @@
 * `SauvegardeActivity.kt` : Affiche les scores et les images débloquées.
 * `Question.kt` : Modèle de données pour les questions du quiz.
 
-## 🚀 Installation
+## Installation
 
 1.  Cloner le projet :
     ```bash
@@ -52,3 +52,4 @@
 ##  Auteur
 
 Projet développé par noctandc dans le cadre d'un projet de cours.
+
